@@ -71,14 +71,16 @@ I care about two things equally: systems that stay maintainable as they grow, an
 ### GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadibraali&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadibraali&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top languages">
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats">
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages">
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmadibraali&hide_border=true&theme=github-dark-blue" alt="Contribution streak">
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadibraali&hide_border=true&theme=github-compact" alt="Contribution graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg">
+    <img width="100%" alt="Contribution graph" src="./profile/snake.svg">
+  </picture>
 </p>
 
 ### Education
